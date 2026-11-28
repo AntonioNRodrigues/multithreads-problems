@@ -15,7 +15,7 @@ class MyTask implements Callable<String> {
 public class FutureExample {
     public static void main(String[] args) {
         try (ExecutorService executorService = Executors.newSingleThreadExecutor()) {
-            MyTaskExecutorService task = new MyTaskExecutorService();
+            MyTask task = new MyTask();
 
             Future<String> future = executorService.submit(task);
 

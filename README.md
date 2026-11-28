@@ -1,5 +1,16 @@
 # Multithreading in Java
 
+## Requirements
+
+- Java 25 JDK (the Gradle toolchain is configured for Java 25).
+- Gradle 9.1 or newer. This repository includes a Gradle wrapper pinned to 9.9.3.
+
+## Build and test
+
+```bash
+./gradlew test
+```
+
 ### 1. What is multithreading in Java?
 
 Multithreading in Java is a process of executing multiple threads simultaneously. A thread is a lightweight sub-process,
