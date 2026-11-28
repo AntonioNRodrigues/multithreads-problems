@@ -2,13 +2,13 @@
 
 ## Requirements
 
-- Java 25 JDK (the Gradle toolchain is configured for Java 25).
-- Gradle 9.1 or newer. This repository includes a Gradle wrapper pinned to 9.9.3.
+- Java 25 JDK (the Maven compiler is configured for Java 25).
+- Apache Maven 3.9 or newer.
 
 ## Build and test
 
 ```bash
-./gradlew test
+mvn clean test
 ```
 
 ### 1. What is multithreading in Java?
